@@ -1,3 +1,5 @@
-# Intellify
+# Ceyoni Physio Jekyll Site
 
-This is the main [Intellify](https://intellify-cloud.github.io/site/) site repository.
+Jekyll rebuild for Ceyoni Valaitham Physiotherapy.
+
+Build assets with `npm run bundle`, then build the site with `bundle exec jekyll build --trace --config _config.yml`.

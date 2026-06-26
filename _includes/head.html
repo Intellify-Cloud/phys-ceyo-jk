@@ -107,11 +107,13 @@
     },
     "publisher": {
       "@type": "Organization",
-      "name": {{ site.company | jsonify }},
+      "name": {{ site.company | jsonify }}
+      {% if site.logo.path %},
       "logo": {
         "@type": "ImageObject",
         "url": {{ site.logo.path | absolute_url | jsonify }}
       }
+      {% endif %}
     },
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }}

@@ -12,9 +12,6 @@ analytics:
   # Set this to a real GA4 measurement ID (for example, G-ABC123) to enable analytics.
   google:
 
-collections:
-  portfolio:
-
 plugins:
   - jekyll-sitemap
 
