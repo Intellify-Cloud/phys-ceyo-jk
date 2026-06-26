@@ -1,0 +1,23 @@
+<section class="c-practice" aria-labelledby="practice-title">
+  <div class="c-shell">
+    <h2 class="c-practice__title font-headline" id="practice-title">{{ site.data.sitetext.practiceInfo.heading }}</h2>
+    <div class="c-practice__grid">
+      {% for group in site.data.sitetext.practiceInfo.groups %}
+      <section class="c-practice__group" aria-labelledby="practice-{{ forloop.index }}">
+        <h3 class="c-practice__group-title" id="practice-{{ forloop.index }}">
+          <span class="material-symbols-outlined" aria-hidden="true">{{ group.icon }}</span>
+          {{ group.title }}
+        </h3>
+        <ul class="c-practice__list">
+          {% for item in group.items %}
+          <li>
+            <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+            {{ item }}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://www.evocopestone.co.za/sitemap.xml

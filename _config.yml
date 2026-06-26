@@ -1,0 +1,35 @@
+url: https://www.ceyoniphysio.co.za
+baseurl: ""
+lang: en
+
+title      : Ceyoni Physio | Physiotherapy Westville
+email      : info@ceyoniphysio.co.za
+description: Expert treatment for neck and back pain, headaches, orthopaedic conditions and post-operative rehabilitation in Westville North, Durban.
+author     : Ceyoni Valaitham
+
+analytics:
+  tag_manager: GTM-M99W7LHF
+  # Set this to a real GA4 measurement ID (for example, G-ABC123) to enable analytics.
+  google:
+
+collections:
+  portfolio:
+
+plugins:
+  - jekyll-sitemap
+
+markdown: kramdown
+
+webserver_headers:
+  - - Access-Control-Allow-Origin
+    - "*"
+  - - Access-Control-Allow-Methods
+    - GET, OPTIONS, HEAD
+
+exclude: [node_modules,webpack-config.js,package.json,package-lock.json,_config_dev.yml]
+
+group: Ceyoni Physio
+
+company: Ceyoni Valaitham Physiotherapy
+
+address: Suite 7, Lan Health Centre, 159A Rodger Sishi Road, Westville North, Durban, 3630

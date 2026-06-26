@@ -1,0 +1,44 @@
+<footer class="c-footer" id="footer">
+  <div class="c-shell">
+    <div class="c-footer__grid">
+      <section>
+        <a class="c-footer__brand font-headline" href="{{ site.baseurl }}/#page-top">{{ site.data.sitetext.footer.brand }}</a>
+        <p class="c-footer__text">{{ site.data.sitetext.footer.tagline }}</p>
+      </section>
+
+      <nav aria-label="Connect">
+        <h2 class="c-footer__heading">{{ site.data.sitetext.footer.connect.heading }}</h2>
+        <ul class="c-footer__links">
+          <li><a href="#contact">{{ site.data.sitetext.footer.connect.links.contact }}</a></li>
+          <li><a href="#" aria-disabled="true">{{ site.data.sitetext.footer.connect.links.instagram }}</a></li>
+          <li><a href="#" aria-disabled="true">{{ site.data.sitetext.footer.connect.links.linkedin }}</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Legal">
+        <h2 class="c-footer__heading">{{ site.data.sitetext.footer.legal.heading }}</h2>
+        <ul class="c-footer__links">
+          <li><a href="{{ site.baseurl }}/privacy-statement">{{ site.data.sitetext.footer.legal.links.privacy }}</a></li>
+          <li><a href="{{ site.baseurl }}/legal">{{ site.data.sitetext.footer.legal.links.terms }}</a></li>
+          <li><a href="#page-top">{{ site.data.sitetext.footer.legal.links.accessibility }}</a></li>
+        </ul>
+      </nav>
+
+      <section>
+        <h2 class="c-footer__heading">{{ site.data.sitetext.footer.location.heading }}</h2>
+        <address class="c-footer__text">
+          {{ site.data.sitetext.footer.location.address }}<br>
+          {{ site.data.sitetext.footer.location.suite }}<br>
+          {{ site.data.sitetext.footer.location.city }}<br>
+          {{ site.data.sitetext.footer.location.extra }}<br>
+          {{ site.data.sitetext.footer.contactInfo.phone }}<br>
+          {{ site.data.sitetext.footer.contactInfo.practiceNo }}
+        </address>
+      </section>
+    </div>
+
+    <div class="c-footer__bottom">
+      <p>{{ site.data.sitetext.footer.copyright }}</p>
+    </div>
+  </div>
+</footer>

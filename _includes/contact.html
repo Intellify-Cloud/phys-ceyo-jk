@@ -1,0 +1,50 @@
+<section class="c-section c-contact" id="contact">
+  <div class="c-shell">
+    <div class="c-contact__panel">
+      <div class="c-contact__map">
+        <iframe
+          title="Map to {{ site.data.sitetext.nav.brand }}"
+          src="https://maps.google.com/maps?q={{ site.data.sitetext.contact.map.query | url_encode }}&z={{ site.data.sitetext.contact.map.zoom }}&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="c-contact__directions" href="{{ site.data.sitetext.contact.map.directionsUrl }}" target="_blank" rel="noopener noreferrer">
+          {{ site.data.sitetext.contact.map.directionsText }}
+        </a>
+      </div>
+
+      <div class="c-contact__form-panel">
+        <h2 class="c-contact__title font-headline">{{ site.data.sitetext.contact.heading }}</h2>
+        <form class="c-contact-form" id="contactForm" action="#" method="post">
+          <div class="c-contact-form__row">
+            <label>
+              <span>{{ site.data.sitetext.contact.form.fullName }}</span>
+              <input name="name" type="text" placeholder="{{ site.data.sitetext.contact.form.fullNamePlaceholder }}" autocomplete="name">
+            </label>
+            <label>
+              <span>{{ site.data.sitetext.contact.form.email }}</span>
+              <input name="email" type="email" placeholder="{{ site.data.sitetext.contact.form.emailPlaceholder }}" autocomplete="email">
+            </label>
+          </div>
+
+          <label>
+            <span>{{ site.data.sitetext.contact.form.reason }}</span>
+            <select name="reason">
+              {% for option in site.data.sitetext.contact.form.reasonOptions %}
+              <option>{{ option }}</option>
+              {% endfor %}
+            </select>
+          </label>
+
+          <label>
+            <span>{{ site.data.sitetext.contact.form.message }}</span>
+            <textarea name="message" rows="4" placeholder="{{ site.data.sitetext.contact.form.messagePlaceholder }}"></textarea>
+          </label>
+
+          <button class="c-button c-button--primary c-button--large c-contact-form__submit" type="submit">
+            {{ site.data.sitetext.contact.form.submit }}
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

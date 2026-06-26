@@ -1,0 +1,23 @@
+{% assign icons = "accessibility_new,psychology,skeleton" | split: "," %}
+
+<section class="c-section c-services" id="services">
+  <div class="c-shell">
+    <div class="c-section__header c-section__header--left">
+      <h2 class="c-section__title font-headline">{{ site.data.sitetext.specializedCare.heading }}</h2>
+      <span class="c-section__rule" aria-hidden="true"></span>
+    </div>
+
+    <div class="c-services__grid">
+      {% for card_hash in site.data.sitetext.specializedCare.cards %}
+      {% assign card = card_hash[1] %}
+      <article class="c-service-card">
+        <div class="c-service-card__icon">
+          <span class="material-symbols-outlined">{{ icons[forloop.index0] }}</span>
+        </div>
+        <h3 class="c-service-card__title font-headline">{{ card.title }}</h3>
+        <p class="c-service-card__text">{{ card.description }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

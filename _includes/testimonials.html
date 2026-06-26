@@ -1,0 +1,49 @@
+<section class="c-section c-testimonials" id="testimonials">
+  <div class="c-shell">
+    <div class="c-section__header c-section__header--center">
+      <h2 class="c-section__title font-headline">{{ site.data.sitetext.testimonials.heading }}</h2>
+      <p class="c-section__intro">{{ site.data.sitetext.testimonials.subheading }}</p>
+    </div>
+
+    <div class="c-testimonials__frame">
+      <div class="c-testimonials__scroller no-scrollbar" data-testimonial-scroller>
+        {% for review in site.data.sitetext.testimonials.reviews %}
+        <article class="c-review-card">
+          <div class="c-review-card__top">
+            <div class="c-review-card__stars" aria-label="{{ review.rating }} out of 5 stars">
+              {% for i in (1..5) %}
+              <span class="material-symbols-outlined{% if i <= review.rating %} is-filled{% endif %}">star</span>
+              {% endfor %}
+            </div>
+            <span class="c-review-card__google" aria-hidden="true">G</span>
+          </div>
+          <p class="c-review-card__quote">{{ review.text }}</p>
+          <footer class="c-review-card__footer">
+            <span class="c-review-card__avatar">{{ review.name | slice: 0 }}</span>
+            <span>
+              <strong>{{ review.name }}</strong>
+              <small>{{ review.date }}</small>
+            </span>
+          </footer>
+        </article>
+        {% endfor %}
+      </div>
+
+      {% if site.data.sitetext.testimonials.reviews.size > 3 %}
+      <div class="c-testimonials__controls">
+        <button class="c-testimonials__button" type="button" data-testimonial-prev aria-label="Previous testimonial">
+          <span class="material-symbols-outlined">arrow_left_alt</span>
+        </button>
+        <button class="c-testimonials__button" type="button" data-testimonial-next aria-label="Next testimonial">
+          <span class="material-symbols-outlined">arrow_right_alt</span>
+        </button>
+      </div>
+      {% endif %}
+    </div>
+
+    <a class="c-testimonials__google-link" href="{{ site.data.sitetext.testimonials.googleReviewsUrl }}" target="_blank" rel="noopener noreferrer">
+      {{ site.data.sitetext.testimonials.googleReviewsText }}
+      <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+    </a>
+  </div>
+</section>

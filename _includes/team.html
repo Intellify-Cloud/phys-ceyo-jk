@@ -1,0 +1,31 @@
+<section class="c-section c-team" id="team">
+  <div class="c-shell c-shell--narrow">
+    <div class="c-section__header c-section__header--center">
+      <h2 class="c-section__title font-headline">{{ site.data.sitetext.team.heading }}</h2>
+      <p class="c-section__intro">{{ site.data.sitetext.team.subheading }}</p>
+    </div>
+
+    <div class="c-team__grid{% if site.data.sitetext.team.members.size == 1 %} c-team__grid--single{% endif %}">
+      {% for person in site.data.sitetext.team.members %}
+      <article class="c-team-card">
+        <div class="c-team-card__image-wrap">
+          <img class="c-team-card__image" src="{{ person.photo }}" alt="{{ person.name }}" loading="lazy" decoding="async">
+          <div class="c-team-card__actions">
+            <a class="c-team-card__action" href="mailto:{{ site.email }}" aria-label="Email {{ person.name }}">
+              <span class="material-symbols-outlined">mail</span>
+            </a>
+            <a class="c-team-card__action" href="#contact" aria-label="Book with {{ person.name }}">
+              <span class="material-symbols-outlined">calendar_today</span>
+            </a>
+          </div>
+        </div>
+        <div class="c-team-card__body">
+          <h3 class="c-team-card__name font-headline">{{ person.name }}</h3>
+          <p class="c-team-card__role">{{ person.role }}</p>
+          <p class="c-team-card__bio">{{ person.bio }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
